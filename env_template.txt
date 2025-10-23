@@ -1,0 +1,11 @@
+# Copy this file to .env and add your actual API keys
+
+# Optional: Set your Hugging Face token for private models
+HUGGINGFACE_TOKEN=your_token_here
+
+# Optional: CRM API keys (for production)
+HUBSPOT_API_KEY=your_hubspot_key
+SALESFORCE_API_KEY=your_salesforce_key
+
+# Environment setting
+ENVIRONMENT=development

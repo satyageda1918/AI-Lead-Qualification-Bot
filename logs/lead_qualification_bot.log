@@ -1,0 +1,135 @@
+2025-08-08 13:03:12 | INFO     | utils.logging:setup_logging:40 - Logging setup completed
+2025-08-08 13:03:13 | INFO     | models.vector_store:_load_or_initialize:54 - Initializing new vector store...
+2025-08-08 13:03:37 | INFO     | models.vector_store:_initialize_index:66 - Initialized FAISS index with dimension 384
+2025-08-08 13:03:37 | INFO     | models.predictive_model:_initialize_model:97 - Initialized new LightGBM model
+2025-08-08 13:03:37 | INFO     | models.llm_pipeline:_initialize_llm:56 - Loading LLM model: mistralai/Mistral-7B-Instruct-v0.2
+2025-08-08 13:03:37 | ERROR    | models.llm_pipeline:_initialize_llm:85 - Error initializing LLM: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2.
+401 Client Error. (Request ID: Root=1-6895a852-7630925f4b9c4af212fd46f9;7801262c-f313-4e6a-a0ec-4901df0371f2)
+
+Cannot access gated repo for url https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2/resolve/main/config.json.
+Access to model mistralai/Mistral-7B-Instruct-v0.2 is restricted. You must have access to it and be authenticated to access it. Please log in.
+2025-08-08 13:03:37 | INFO     | models.llm_pipeline:_initialize_fallback:91 - Initializing fallback LLM
+2025-08-08 13:03:37 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:03:37 | INFO     | models.vector_store:clear:263 - Vector store cleared
+2025-08-08 13:03:38 | INFO     | models.vector_store:add_documents:156 - Added 7 chunks to vector store
+2025-08-08 13:03:38 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:03:38 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 product_docs documents
+2025-08-08 13:03:38 | INFO     | models.vector_store:add_documents:156 - Added 8 chunks to vector store
+2025-08-08 13:03:38 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:03:38 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 case_studies documents
+2025-08-08 13:03:39 | INFO     | models.vector_store:add_documents:156 - Added 12 chunks to vector store
+2025-08-08 13:03:39 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:03:39 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 competitor_battlecards documents
+2025-08-08 13:03:39 | INFO     | models.vector_store:initialize_vector_store_from_files:306 - Vector store initialization complete
+2025-08-08 13:03:39 | INFO     | __main__:_initialize_components:54 - Training predictive model with existing data...
+2025-08-08 13:03:39 | ERROR    | models.predictive_model:train_model_from_data:456 - Error training model: invalid syntax. Perhaps you forgot a comma? (<string>, line 1)
+2025-08-08 13:03:39 | INFO     | __main__:_initialize_components:57 - All components initialized successfully
+2025-08-08 13:03:39 | INFO     | __main__:main:363 - Starting AI Lead Qualification Bot on port 7860
+2025-08-08 13:08:28 | INFO     | utils.logging:setup_logging:40 - Logging setup completed
+2025-08-08 13:08:37 | INFO     | models.predictive_model:_initialize_model:97 - Initialized new LightGBM model
+2025-08-08 13:08:37 | WARNING  | models.predictive_model:train_model_from_data:476 - Error parsing row 0: invalid syntax. Perhaps you forgot a comma? (<unknown>, line 1)
+2025-08-08 13:08:37 | WARNING  | models.predictive_model:train_model_from_data:476 - Error parsing row 1: invalid syntax. Perhaps you forgot a comma? (<unknown>, line 1)
+2025-08-08 13:08:37 | WARNING  | models.predictive_model:train_model_from_data:476 - Error parsing row 2: invalid syntax. Perhaps you forgot a comma? (<unknown>, line 1)
+2025-08-08 13:08:37 | WARNING  | models.predictive_model:train_model_from_data:476 - Error parsing row 3: invalid syntax. Perhaps you forgot a comma? (<unknown>, line 1)
+2025-08-08 13:08:37 | WARNING  | models.predictive_model:train_model_from_data:476 - Error parsing row 4: invalid syntax. Perhaps you forgot a comma? (<unknown>, line 1)
+2025-08-08 13:08:37 | WARNING  | models.predictive_model:train_model_from_data:476 - Error parsing row 5: invalid syntax. Perhaps you forgot a comma? (<unknown>, line 1)
+2025-08-08 13:08:37 | WARNING  | models.predictive_model:train_model_from_data:476 - Error parsing row 6: invalid syntax. Perhaps you forgot a comma? (<unknown>, line 1)
+2025-08-08 13:08:37 | WARNING  | models.predictive_model:train_model_from_data:476 - Error parsing row 7: invalid syntax. Perhaps you forgot a comma? (<unknown>, line 1)
+2025-08-08 13:08:37 | WARNING  | models.predictive_model:train_model_from_data:476 - Error parsing row 8: invalid syntax. Perhaps you forgot a comma? (<unknown>, line 1)
+2025-08-08 13:08:37 | WARNING  | models.predictive_model:train_model_from_data:476 - Error parsing row 9: invalid syntax. Perhaps you forgot a comma? (<unknown>, line 1)
+2025-08-08 13:08:37 | WARNING  | models.predictive_model:train_model_from_data:480 - No valid training data found
+2025-08-08 13:08:37 | INFO     | models.vector_store:_load_or_initialize:51 - Loading existing vector store...
+2025-08-08 13:08:42 | INFO     | models.vector_store:_load_index:85 - Loaded vector store with 27 documents
+2025-08-08 13:08:42 | INFO     | models.llm_pipeline:_initialize_llm:56 - Loading LLM model: microsoft/DialoGPT-medium
+2025-08-08 13:08:46 | ERROR    | models.llm_pipeline:_initialize_llm:85 - Error initializing LLM: Using a `device_map`, `tp_plan`, `torch.device` context manager or setting `torch.set_default_device(device)` requires `accelerate`. You can install it with `pip install accelerate`
+2025-08-08 13:08:46 | INFO     | models.llm_pipeline:_initialize_fallback:91 - Initializing fallback LLM
+2025-08-08 13:13:14 | INFO     | utils.logging:setup_logging:40 - Logging setup completed
+2025-08-08 13:13:29 | INFO     | models.predictive_model:_initialize_model:97 - Initialized new LightGBM model
+2025-08-08 13:13:29 | WARNING  | models.predictive_model:train:249 - Insufficient training data. Need at least 100 samples.
+2025-08-08 13:13:29 | INFO     | models.predictive_model:train_model_from_data:511 - Model training completed with 10 samples
+2025-08-08 13:13:29 | INFO     | models.vector_store:_load_or_initialize:51 - Loading existing vector store...
+2025-08-08 13:13:34 | INFO     | models.vector_store:_load_index:85 - Loaded vector store with 27 documents
+2025-08-08 13:13:34 | INFO     | models.llm_pipeline:_initialize_llm:56 - Loading LLM model: microsoft/DialoGPT-medium
+2025-08-08 13:16:16 | INFO     | models.llm_pipeline:_initialize_llm:82 - LLM pipeline initialized successfully
+2025-08-08 13:19:37 | INFO     | utils.logging:setup_logging:40 - Logging setup completed
+2025-08-08 13:19:37 | INFO     | models.vector_store:_load_or_initialize:51 - Loading existing vector store...
+2025-08-08 13:19:42 | INFO     | models.vector_store:_load_index:85 - Loaded vector store with 27 documents
+2025-08-08 13:19:42 | INFO     | models.predictive_model:_initialize_model:97 - Initialized new LightGBM model
+2025-08-08 13:19:42 | INFO     | models.llm_pipeline:_initialize_llm:56 - Loading LLM model: microsoft/DialoGPT-medium
+2025-08-08 13:19:47 | INFO     | models.llm_pipeline:_initialize_llm:82 - LLM pipeline initialized successfully
+2025-08-08 13:19:47 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:19:47 | INFO     | models.vector_store:clear:263 - Vector store cleared
+2025-08-08 13:19:48 | INFO     | models.vector_store:add_documents:156 - Added 7 chunks to vector store
+2025-08-08 13:19:48 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:19:48 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 product_docs documents
+2025-08-08 13:19:48 | INFO     | models.vector_store:add_documents:156 - Added 8 chunks to vector store
+2025-08-08 13:19:48 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:19:48 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 case_studies documents
+2025-08-08 13:19:49 | INFO     | models.vector_store:add_documents:156 - Added 12 chunks to vector store
+2025-08-08 13:19:49 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:19:49 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 competitor_battlecards documents
+2025-08-08 13:19:49 | INFO     | models.vector_store:initialize_vector_store_from_files:306 - Vector store initialization complete
+2025-08-08 13:19:49 | INFO     | __main__:_initialize_components:54 - Training predictive model with existing data...
+2025-08-08 13:19:49 | WARNING  | models.predictive_model:train:249 - Insufficient training data. Need at least 100 samples.
+2025-08-08 13:19:49 | INFO     | models.predictive_model:train_model_from_data:511 - Model training completed with 10 samples
+2025-08-08 13:19:49 | INFO     | __main__:_initialize_components:57 - All components initialized successfully
+2025-08-08 13:19:49 | INFO     | __main__:main:363 - Starting AI Lead Qualification Bot on port 7860
+2025-08-08 13:21:20 | ERROR    | models.llm_pipeline:_generate_response:185 - Error generating LLM response: index out of range in self
+2025-08-08 13:21:20 | WARNING  | models.predictive_model:predict:298 - Model not trained. Using default predictions.
+2025-08-08 13:21:53 | ERROR    | models.llm_pipeline:_generate_response:185 - Error generating LLM response: index out of range in self
+2025-08-08 13:21:53 | WARNING  | models.predictive_model:predict:298 - Model not trained. Using default predictions.
+2025-08-08 13:38:24 | INFO     | utils.logging:setup_logging:40 - Logging setup completed
+2025-08-08 13:38:24 | INFO     | models.vector_store:_load_or_initialize:51 - Loading existing vector store...
+2025-08-08 13:38:30 | INFO     | models.vector_store:_load_index:85 - Loaded vector store with 27 documents
+2025-08-08 13:38:30 | INFO     | models.predictive_model:_initialize_model:97 - Initialized new LightGBM model
+2025-08-08 13:38:30 | INFO     | models.llm_pipeline:_initialize_llm:56 - Loading LLM model: microsoft/DialoGPT-medium
+2025-08-08 13:38:38 | INFO     | models.llm_pipeline:_initialize_llm:82 - LLM pipeline initialized successfully
+2025-08-08 13:38:38 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:38:38 | INFO     | models.vector_store:clear:263 - Vector store cleared
+2025-08-08 13:38:39 | INFO     | models.vector_store:add_documents:156 - Added 7 chunks to vector store
+2025-08-08 13:38:39 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:38:39 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 product_docs documents
+2025-08-08 13:38:40 | INFO     | models.vector_store:add_documents:156 - Added 8 chunks to vector store
+2025-08-08 13:38:40 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:38:40 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 case_studies documents
+2025-08-08 13:38:41 | INFO     | models.vector_store:add_documents:156 - Added 12 chunks to vector store
+2025-08-08 13:38:41 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:38:41 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 competitor_battlecards documents
+2025-08-08 13:38:41 | INFO     | models.vector_store:initialize_vector_store_from_files:306 - Vector store initialization complete
+2025-08-08 13:38:41 | INFO     | __main__:_initialize_components:54 - Training predictive model with existing data...
+2025-08-08 13:38:41 | WARNING  | models.predictive_model:train:249 - Insufficient training data. Need at least 100 samples.
+2025-08-08 13:38:41 | INFO     | models.predictive_model:train_model_from_data:511 - Model training completed with 10 samples
+2025-08-08 13:38:41 | INFO     | __main__:_initialize_components:57 - All components initialized successfully
+2025-08-08 13:38:42 | INFO     | __main__:main:363 - Starting AI Lead Qualification Bot on port 7860
+2025-08-08 13:42:23 | ERROR    | models.llm_pipeline:_generate_response:185 - Error generating LLM response: index out of range in self
+2025-08-08 13:42:23 | WARNING  | models.predictive_model:predict:298 - Model not trained. Using default predictions.
+2025-08-08 13:43:15 | INFO     | utils.crm_integration:_mock_create_lead:195 - Mock: Created HubSpot lead mock_hubspot_1754640795.279441 with data: {'name': None, 'email': None, 'company': None, 'role': None, 'industry': None, 'intent': 'researching', 'score': 50, 'tags': ['low_priority', 'nurture']}
+2025-08-08 13:43:15 | INFO     | utils.crm_integration:_mock_create_lead:361 - Mock: Created Salesforce lead mock_salesforce_1754640795.283687 with data: {'name': None, 'email': None, 'company': None, 'role': None, 'industry': None, 'intent': 'researching', 'score': 50, 'tags': ['low_priority', 'nurture']}
+2025-08-08 13:55:16 | INFO     | utils.logging:setup_logging:40 - Logging setup completed
+2025-08-08 13:55:16 | INFO     | models.vector_store:_load_or_initialize:51 - Loading existing vector store...
+2025-08-08 13:55:21 | INFO     | models.vector_store:_load_index:85 - Loaded vector store with 27 documents
+2025-08-08 13:55:21 | INFO     | models.predictive_model:_initialize_model:97 - Initialized new LightGBM model
+2025-08-08 13:55:21 | INFO     | models.llm_pipeline:_initialize_llm:56 - Loading LLM model: microsoft/DialoGPT-medium
+2025-08-08 13:55:28 | INFO     | models.llm_pipeline:_initialize_llm:82 - LLM pipeline initialized successfully
+2025-08-08 13:55:28 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:55:28 | INFO     | models.vector_store:clear:263 - Vector store cleared
+2025-08-08 13:55:29 | INFO     | models.vector_store:add_documents:156 - Added 7 chunks to vector store
+2025-08-08 13:55:29 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:55:29 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 product_docs documents
+2025-08-08 13:55:30 | INFO     | models.vector_store:add_documents:156 - Added 8 chunks to vector store
+2025-08-08 13:55:30 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:55:30 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 case_studies documents
+2025-08-08 13:55:31 | INFO     | models.vector_store:add_documents:156 - Added 12 chunks to vector store
+2025-08-08 13:55:31 | INFO     | models.vector_store:_save_index:109 - Vector store saved successfully
+2025-08-08 13:55:31 | INFO     | models.vector_store:initialize_vector_store_from_files:304 - Loaded 1 competitor_battlecards documents
+2025-08-08 13:55:31 | INFO     | models.vector_store:initialize_vector_store_from_files:306 - Vector store initialization complete
+2025-08-08 13:55:31 | INFO     | __main__:_initialize_components:54 - Training predictive model with existing data...
+2025-08-08 13:55:31 | WARNING  | models.predictive_model:train:249 - Insufficient training data. Need at least 100 samples.
+2025-08-08 13:55:31 | INFO     | models.predictive_model:train_model_from_data:511 - Model training completed with 10 samples
+2025-08-08 13:55:31 | INFO     | __main__:_initialize_components:57 - All components initialized successfully
+2025-08-08 13:55:32 | INFO     | __main__:main:406 - Starting AI Lead Qualification Bot on port 7860
+2025-08-08 13:56:36 | ERROR    | models.llm_pipeline:_generate_response:185 - Error generating LLM response: index out of range in self
+2025-08-08 13:56:36 | WARNING  | models.predictive_model:predict:298 - Model not trained. Using default predictions.
+2025-08-08 13:56:47 | INFO     | utils.crm_integration:_mock_create_lead:195 - Mock: Created HubSpot lead mock_hubspot_1754641607.062933 with data: {'name': None, 'email': None, 'company': None, 'role': None, 'industry': None, 'intent': 'researching', 'score': 50, 'tags': ['low_priority', 'nurture']}
+2025-08-08 13:56:47 | INFO     | utils.crm_integration:_mock_create_lead:361 - Mock: Created Salesforce lead mock_salesforce_1754641607.066297 with data: {'name': None, 'email': None, 'company': None, 'role': None, 'industry': None, 'intent': 'researching', 'score': 50, 'tags': ['low_priority', 'nurture']}
